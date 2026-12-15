@@ -6,11 +6,17 @@
 
 ## 대표 프로젝트
 
-| 프로젝트 | 맡은 일과 확인한 결과 |
-| --- | --- |
-| [LabGear](https://github.com/gduck0/labgear-service) | Spring Boot 기자재 예약 서비스. 같은 기자재에 기간이 겹치는 예약 두 건을 동시에 보내는 테스트를 MySQL에서 30회 반복했고, 매번 한 건만 저장됐습니다. |
-| [우산있나우](https://github.com/gduck0/umbrellaisnow) | Android 앱과 FastAPI 서버를 만들었습니다. QR로 보관함을 열고 센서 신호를 받아 실제 대여와 반납을 확정합니다. |
-| [오늘 뭐 먹지?](https://github.com/gduck0/oneul-menu-portfolio) | 팀 프로젝트를 바탕으로 다시 만든 식단 서비스입니다. 한 끼만 바꾸거나 실제로 먹은 양을 따로 기록할 수 있습니다. |
+### [LabGear](https://github.com/gduck0/labgear-service) · 기자재 예약·대여
+
+Spring Boot로 예약 API를 구현하고 같은 기자재의 예약 요청을 순서대로 처리했습니다. MySQL에서 같은 기간의 예약 두 건을 동시에 보낸 **30회 모두 한 건만 저장**됐습니다.
+
+### [우산있나우](https://github.com/gduck0/umbrellaisnow) · 무인 우산 대여
+
+Android 앱과 FastAPI 서버를 만들어 QR과 보관함 센서를 연결했습니다. [후속 서버 테스트](https://github.com/gduck0/umbrellaisnow#qr-sensor-tests)에서 같은 반납 신호가 두 번 들어와도 **포인트는 한 번만 반환**됐습니다.
+
+### [오늘 뭐 먹지?](https://github.com/gduck0/oneul-menu-portfolio) · 식단 추천과 기록
+
+팀 RAG 시제품 이후 조건에 따라 메뉴를 추천하고 섭취량을 기록하는 서비스를 혼자 다시 만들었습니다. 식단 버전을 비교해 **이전 화면에서 보낸 수정이 최신 식단을 덮어쓰지 않도록** 했습니다.
 
 **기타 프로젝트:** [스마트홈 통합 제어 시스템](https://github.com/gduck0/smarthome) / [디멘시아](https://github.com/gduck0/dementia)
 
