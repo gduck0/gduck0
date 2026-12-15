@@ -14,7 +14,7 @@ Spring Boot로 예약 API를 구현하고 같은 기자재의 예약 요청을 �
 
 Android 앱과 FastAPI 서버를 만들어 QR과 보관함 센서를 연결했습니다. [후속 서버 테스트](https://github.com/gduck0/umbrellaisnow#1-같은-qr로-동시에-요청해도-대여-허가는-한-건)에서 같은 반납 신호가 두 번 들어와도 **포인트는 한 번만 반환**됐습니다.
 
-### [오늘 뭐 먹지?](https://github.com/gduck0/oneul-menu-portfolio) · 식단 추천과 기록
+### [오늘 뭐 먹지?](https://github.com/gduck0/oneul-menu) · 식단 추천과 기록
 
 팀 RAG 시제품 이후 조건에 따라 메뉴를 추천하고 섭취량을 기록하는 서비스를 혼자 다시 만들었습니다. 식단 버전을 비교해 **이전 화면에서 보낸 수정이 최신 식단을 덮어쓰지 않도록** 했습니다.
 
