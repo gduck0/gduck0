@@ -12,7 +12,7 @@ Spring Boot로 예약 API를 구현하고 같은 기자재의 예약 요청을 �
 
 ### [우산있나우](https://github.com/gduck0/umbrellaisnow) · 무인 우산 대여
 
-Android 앱과 FastAPI 서버를 만들어 QR과 보관함 센서를 연결했습니다. [후속 서버 테스트](https://github.com/gduck0/umbrellaisnow#qr-sensor-tests)에서 같은 반납 신호가 두 번 들어와도 **포인트는 한 번만 반환**됐습니다.
+Android 앱과 FastAPI 서버를 만들어 QR과 보관함 센서를 연결했습니다. [후속 서버 테스트](https://github.com/gduck0/umbrellaisnow#1-같은-qr로-동시에-요청해도-대여-허가는-한-건)에서 같은 반납 신호가 두 번 들어와도 **포인트는 한 번만 반환**됐습니다.
 
 ### [오늘 뭐 먹지?](https://github.com/gduck0/oneul-menu-portfolio) · 식단 추천과 기록
 
