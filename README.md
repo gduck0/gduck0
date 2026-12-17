@@ -1,23 +1,25 @@
-# 길덕영
+# 길덕영 | 신입 백엔드 개발자
 
-신입 백엔드 개발자입니다. 문제가 다시 생기는 조건을 찾고, 수정한 뒤에는 응답과 DB에 남는 결과를 함께 확인합니다.
+**Java · Spring Boot · MySQL**  
+요청이 겹치거나 작업 순서가 바뀌어도, 응답과 DB에 남는 결과가 맞는지 확인합니다.
 
-한국전력기술 현장실습에서는 같은 문서를 다시 처리했을 때 예전 OCR 결과가 새 결과를 덮어쓰는 오류를 재현하고 고쳤습니다.
+[Notion 포트폴리오](https://app.notion.com/p/90ee14d1855a4fccb0bc3c278c89fe20) · [이메일](mailto:deokyoung.dev@gmail.com)
 
-## 대표 프로젝트
+## 먼저 볼 두 가지 경험
 
-### [LabGear](https://github.com/gduck0/labgear-service) · 기자재 예약·대여
+### [LabGear](https://github.com/gduck0/labgear-service) · 같은 기자재의 겹치는 예약 방지
 
-Spring Boot로 예약 API를 구현하고 같은 기자재의 예약 요청을 순서대로 처리했습니다. MySQL에서 같은 기간의 예약 두 건을 동시에 보낸 **30회 모두 한 건만 저장**됐습니다.
+기자재 행을 잠근 뒤 기간 중복 검사와 저장을 한 트랜잭션에서 처리했습니다. **예약 요청 2건을 동시에 보낸 MySQL 테스트를 30회 반복**했고, 매회 성공 1건·충돌 1건, DB에는 예약 1건만 남았습니다.
 
-### [우산있나우](https://github.com/gduck0/umbrellaisnow) · 무인 우산 대여
+[동시성 설계와 테스트](https://github.com/gduck0/labgear-service/blob/main/docs/concurrency-scenarios.md) · [변경 PR](https://github.com/gduck0/labgear-service/pull/8)
 
-Android 앱과 FastAPI 서버를 만들어 QR과 보관함 센서를 연결했습니다. [후속 서버 테스트](https://github.com/gduck0/umbrellaisnow/blob/main/server/tests/test_concurrency.py#L86-L107)에서 같은 반납 신호가 두 번 들어와도 **포인트는 한 번만 반환**됐습니다.
+### 한국전력기술 현장실습 · 재처리 뒤 예전 OCR 결과가 보이는 문제
 
-### [오늘 뭐 먹지?](https://github.com/gduck0/oneul-menu) · 식단 추천과 기록
+같은 문서를 재처리할 때 먼저 시작한 작업이 늦게 끝나 최신 결과를 덮는 상황을 재현했습니다. 이전 작업의 결과가 최신 결과를 바꾸지 않도록 수정했습니다.
 
-팀 RAG 시제품 이후 조건에 따라 메뉴를 추천하고 섭취량을 기록하는 서비스를 혼자 다시 만들었습니다. 식단 버전을 비교해 **이전 화면에서 보낸 수정이 최신 식단을 덮어쓰지 않도록** 했습니다.
+## 다른 프로젝트
 
-**기타 프로젝트:** [스마트홈 통합 제어 시스템](https://github.com/gduck0/smarthome) / [디멘시아](https://github.com/gduck0/dementia)
-
-**이메일:** [deokyoung.dev@gmail.com](mailto:deokyoung.dev@gmail.com)
+- **[우산있나우?](https://github.com/gduck0/umbrellaisnow)** · Kotlin 앱과 FastAPI 서버를 개발하고 QR과 보관함 센서를 연동했습니다. [후속 서버 테스트](https://github.com/gduck0/umbrellaisnow/blob/main/server/tests/test_concurrency.py#L86-L107)에서 반납 신호를 두 번 처리해도 포인트 반환은 한 번이었습니다.
+- **[오늘 뭐 먹지?](https://github.com/gduck0/oneul-menu)** · 2025년 팀 RAG 시제품과 별개로, 2026년에는 조건 기반 추천과 섭취 기록을 개인 프로젝트로 다시 만들었습니다. 식단 버전을 비교해 이전 화면의 수정이 최신 식단을 덮지 않게 했습니다.
+- **[스마트홈](https://github.com/gduck0/smarthome)** · 라즈베리파이에서 화재·지진 감지와 장치 제어를 메시지 큐로 연결했습니다.
+- **[디멘시아](https://github.com/gduck0/dementia)** · Unity VR의 체험 연출을 구현했습니다. 서버 연결이 불안정해 최종 시제품의 일부 효과는 로컬 실행으로 전환했습니다.
