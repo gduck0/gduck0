@@ -17,6 +17,8 @@
 
 문서를 다시 처리했는데도 예전 결과가 보이는 상황을 재현했습니다. 먼저 시작한 OCR 작업이 늦게 끝나 새 결과를 덮는 문제였습니다. 이전 작업에서 뒤늦게 들어온 결과는 반영하지 않도록 수정했습니다.
 
+[현장실습 상세: 문서 처리 복구·필드 표준화·성적서 검토](https://github.com/gduck0/gduck0/blob/main/docs/internship-document-processing.md)
+
 ## 다른 프로젝트
 
 - **[우산있나우?](https://github.com/gduck0/umbrellaisnow)** · Kotlin 앱과 FastAPI 서버를 개발하고 QR과 보관함 센서를 연동했습니다. [후속 서버 테스트](https://github.com/gduck0/umbrellaisnow/blob/main/server/tests/test_concurrency.py#L86-L107)에서 반납 신호를 두 번 처리해도 포인트 반환은 한 번이었습니다.
