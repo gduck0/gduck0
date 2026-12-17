@@ -5,7 +5,7 @@
 
 [Notion 포트폴리오](https://app.notion.com/p/90ee14d1855a4fccb0bc3c278c89fe20) · [이메일](mailto:deokyoung.dev@gmail.com)
 
-## 먼저 볼 두 가지 경험
+## 주요 개발 경험
 
 ### [LabGear](https://github.com/gduck0/labgear-service) · 같은 기자재의 겹치는 예약 방지
 
