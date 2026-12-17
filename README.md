@@ -20,6 +20,6 @@
 ## 다른 프로젝트
 
 - **[우산있나우?](https://github.com/gduck0/umbrellaisnow)** · Kotlin 앱과 FastAPI 서버를 개발하고 QR과 보관함 센서를 연동했습니다. [후속 서버 테스트](https://github.com/gduck0/umbrellaisnow/blob/main/server/tests/test_concurrency.py#L86-L107)에서 반납 신호를 두 번 처리해도 포인트 반환은 한 번이었습니다.
-- **[오늘 뭐 먹지?](https://github.com/gduck0/oneul-menu)** · 2025년 팀 RAG 시제품과 별개로, 2026년에는 조건 기반 추천과 섭취 기록을 개인 프로젝트로 다시 만들었습니다. 식단 버전을 비교해 이전 화면의 수정이 최신 식단을 덮지 않게 했습니다.
+- **[오늘 뭐 먹지?](https://github.com/gduck0/oneul-menu)** · 2025년 팀 RAG 시제품과 별개로, 2026년에는 조건 기반 추천과 섭취 기록을 개인 프로젝트로 다시 만들었습니다. 식단 버전을 비교해 이전 화면의 수정이 최신 식단을 덮지 않게 했습니다. [재전송·버전 충돌 테스트](https://github.com/gduck0/oneul-menu/blob/main/backend/tests/test_planner_api.py#L215-L223)
 - **[스마트홈](https://github.com/gduck0/smarthome)** · 라즈베리파이에서 화재·지진 감지와 장치 제어를 메시지 큐로 연결했습니다.
 - **[디멘시아](https://github.com/gduck0/dementia)** · Unity VR의 체험 연출을 구현했습니다. 서버 연결이 불안정해 최종 시제품의 일부 효과는 로컬 실행으로 전환했습니다.
