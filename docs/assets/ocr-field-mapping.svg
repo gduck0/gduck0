@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" width="720" height="370" role="img" aria-labelledby="t d">
+  <title id="t">추출 필드 표준화</title><desc id="d">추출한 항목 이름을 표준 필드와 대조한다. 대응 필드가 있으면 기존 컬럼에 연결한다. 대응 필드가 없으면 신규 컬럼을 차단하고 원본 응답을 남긴다.</desc>
+  <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#65778F"/></marker></defs>
+  <rect x="1" y="1" width="718" height="368" rx="20" fill="#F7F9FC" stroke="#DCE3ED" stroke-width="2"/>
+  <g font-family="Noto Sans CJK KR,Noto Sans KR,Malgun Gothic,Apple SD Gothic Neo,sans-serif" fill="#1C2C40">
+    <text x="32" y="43" font-size="25" font-weight="700">추출한 항목을 저장할 때</text>
+    <text x="32" y="72" font-size="17" fill="#53667E">추출한 이름을 기존 필드에 연결할 수 있는지 확인합니다.</text>
+    <rect x="32" y="92" width="202" height="66" rx="10" fill="#E5EEF9"/>
+    <text x="133" y="121" font-size="22" text-anchor="middle" font-weight="700">추출 결과</text>
+    <text x="133" y="145" font-size="16" text-anchor="middle" fill="#425771">항목 이름</text>
+    <path d="M246 125H283" stroke="#65778F" stroke-width="2.6" fill="none" marker-end="url(#ar)"/>
+    <rect x="298" y="92" width="390" height="66" rx="10" fill="#FFFFFF" stroke="#90A8C8" stroke-width="2"/>
+    <text x="493" y="132" font-size="24" text-anchor="middle" font-weight="700">표준 필드와 대조</text>
+    <path d="M493 158V188H187V218" stroke="#65778F" stroke-width="2.6" fill="none" marker-end="url(#ar)" stroke-linejoin="round"/>
+    <path d="M493 188H533V218" stroke="#65778F" stroke-width="2.6" fill="none" marker-end="url(#ar)" stroke-linejoin="round"/>
+    <rect x="32" y="228" width="310" height="106" rx="12" fill="#EFF8F4" stroke="#BFDCCE"/>
+    <text x="52" y="257" font-size="17" font-weight="700" fill="#23634F">같은 항목</text>
+    <text x="52" y="288" font-size="23" font-weight="700" fill="#165F44">기존 컬럼 연결</text>
+    <text x="52" y="315" font-size="16" fill="#4C6658">표준 이름으로 저장</text>
+    <rect x="378" y="228" width="310" height="106" rx="12" fill="#FFF5F2" stroke="#EBCBC1"/>
+    <text x="398" y="257" font-size="17" font-weight="700" fill="#963E33">대응 필드 없음</text>
+    <text x="398" y="288" font-size="23" font-weight="700" fill="#90372C">신규 컬럼 차단</text>
+    <text x="398" y="315" font-size="16" fill="#5C6878">원본 응답 보존</text>
+    <text x="32" y="355" font-size="13" fill="#69798D">설명을 위해 일반화한 처리 규칙</text>
+  </g>
+</svg>
